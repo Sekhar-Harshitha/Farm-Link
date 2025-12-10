@@ -1,0 +1,8 @@
+{
+  "name": "FarmLinkz",
+  "description": "A sustainable farm-to-consumer bridge powered by AI and Blockchain transparency.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
